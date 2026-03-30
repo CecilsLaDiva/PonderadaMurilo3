@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "author": "CeciliaLC",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-pi-pico-w", "id": "pico", "top": -8.45, "left": -5.55, "attrs": {} },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": 150.2,
+      "left": 268.8,
+      "attrs": { "color": "black", "xray": "" }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "pot1",
+      "top": -58.9,
+      "left": 297.4,
+      "attrs": { "value": "500" }
+    }
+  ],
+  "connections": [
+    [ "pico:GP14", "btn1:1.l", "green", [ "h0" ] ],
+    [ "pico:GND.8", "btn1:2.r", "black", [ "h0" ] ],
+    [ "pico:3V3", "pot1:VCC", "red", [ "h0" ] ],
+    [ "pico:GND.3", "pot1:GND", "black", [ "h0" ] ],
+    [ "pico:GP26", "pot1:SIG", "blue", [ "h0" ] ]
+  ],
+  "dependencies": {}
+}
